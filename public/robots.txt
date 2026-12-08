@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Site haritasının yeri
-Sitemap: https://kardesler-tarim.vercel.app/sitemap.xml
+Sitemap: https://kardeslertarim.vercel.app/sitemap.xml

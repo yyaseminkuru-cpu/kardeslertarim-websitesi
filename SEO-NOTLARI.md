@@ -85,7 +85,7 @@ Google bu sayede işletmeyi yerel aramalarda ve bilgi kartlarında daha iyi eşl
 ## Yapılacaklar (kod dışı, en az kod kadar önemli)
 
 1. **Google Search Console** (https://search.google.com/search-console)
-   - "URL ön eki" ile `https://kardesler-tarim.vercel.app/` ekle.
+   - "URL ön eki" ile `https://kardeslertarim.vercel.app/` ekle.
    - Doğrulama için "HTML etiketi" yöntemi: verilen `<meta name="google-site-verification" ...>`
      satırını `index.html` `<head>` içine ekleyip deploy et.
    - **Site haritaları** → `sitemap.xml` gönder.

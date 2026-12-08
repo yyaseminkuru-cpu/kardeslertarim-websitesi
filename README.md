@@ -4,7 +4,7 @@ Tarım sektöründe faaliyet gösteren bir firma için modern web standartların
 
 ## 🔗 Canlı Önizleme
 Proje şu anda aktif olarak yayındadır ve ziyaret edilebilir:
-> 🌐 https://kardesler-tarim.vercel.app/
+> 🌐 https://kardeslertarim.vercel.app/
 
 ## 🎯 Projenin Amacı ve Özellikleri
 Firmanın dijital varlığını güçlendirmek, sunduğu ürün ve hizmetleri en doğru şekilde sergilemek amacıyla sıfırdan inşa edilmiştir.
