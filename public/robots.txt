@@ -1,0 +1,6 @@
+# Tüm arama motoru botlarına siteyi tarama izni ver
+User-agent: *
+Allow: /
+
+# Site haritasının yeri
+Sitemap: https://kardesler-tarim.vercel.app/sitemap.xml

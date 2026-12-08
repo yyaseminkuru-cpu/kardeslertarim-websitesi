@@ -1,13 +1,13 @@
-
 import "./Contact.css";
-import React, { useState } from 'react';
+import { useState } from "react";
+
+const WHATSAPP_NO = "905356443058";
 
 function Contact() {
   const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    product: '',
-    message: ''
+    name: "",
+    phone: "",
+    message: "",
   });
 
   const handleChange = (e) => {
@@ -17,53 +17,55 @@ function Contact() {
   const handleWhatsAppSubmit = (e) => {
     e.preventDefault();
 
-    // Babanın WhatsApp Numarası (Kendi numaranızla güncelleyin)
-    const babaNumber = "905356443058"; // Örnek: "905356443058" (ülke kodu dahil)
+    const text =
+      `🌱 *Kardeşler Tarım - İletişim Formu*\n\n` +
+      `👤 *Ad Soyad:* ${formData.name}\n` +
+      `📞 *Telefon:* ${formData.phone}\n` +
+      `💬 *Mesajınız ve ihtiyacınız olan ürün:* ${formData.message}`;
 
-    // WhatsApp'ta alt alta düzenli görünecek metin şablonu
-    const text = `🌱 *Kardeşler Tarım - İletişim Formu* %0A%0A` +
-                 `👤 *Ad Soyad:* ${formData.name}%0A` +
-                 `📞 *Telefon:* ${formData.phone}%0A` +
-                 `💬 *mesajınız ve ihtiyacınız olan ürün:* ${formData.message}`;
-
-    // WhatsApp Web veya Uygulamasına yönlendirme linki
-    const whatsappUrl = `https://wa.me/${babaNumber}?text=${text}`;
-    window.open(whatsappUrl, '_blank');
+    // encodeURIComponent: "&", "#" gibi karakterler mesajı bozmasın
+    const whatsappUrl = `https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(text)}`;
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
 
   return (
     <section id="contact" className="contact-section">
       <div className="contact-container">
         <h2>Bizimle İletişime Geçin</h2>
-        
+
+        {/* aria-label: placeholder görünmez olunca da alanın ne olduğu bilinsin (erişilebilirlik) */}
         <form onSubmit={handleWhatsAppSubmit} className="contact-form">
-          <input 
-            type="text" 
-            name="name" 
-            placeholder="Adınız Soyadınız" 
-            value={formData.name} 
-            onChange={handleChange} 
-            required 
+          <input
+            type="text"
+            name="name"
+            placeholder="Adınız Soyadınız"
+            aria-label="Adınız Soyadınız"
+            autoComplete="name"
+            value={formData.name}
+            onChange={handleChange}
+            required
           />
-          
-          <input 
-            type="tel" 
-            name="phone" 
-            placeholder="Telefon Numaranız" 
-            value={formData.phone} 
-            onChange={handleChange} 
-            required 
+
+          <input
+            type="tel"
+            name="phone"
+            placeholder="Telefon Numaranız"
+            aria-label="Telefon Numaranız"
+            autoComplete="tel"
+            value={formData.phone}
+            onChange={handleChange}
+            required
           />
-          
-          
-          <textarea 
-            name="message" 
-            placeholder="Mesajınız ve ihtiyacınız Olan Ürün" 
-            value={formData.message} 
-            onChange={handleChange} 
-            required 
+
+          <textarea
+            name="message"
+            placeholder="Mesajınız ve İhtiyacınız Olan Ürün"
+            aria-label="Mesajınız ve ihtiyacınız olan ürün"
+            value={formData.message}
+            onChange={handleChange}
+            required
           ></textarea>
-          
+
           <button type="submit" className="contact-submit-btn">
             WhatsApp ile Gönder ➔
           </button>

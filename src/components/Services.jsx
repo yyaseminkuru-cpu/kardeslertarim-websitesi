@@ -14,19 +14,18 @@ function Services() {
       <div className="services-heading-area">
         <p className="services-pre-title">Neler Yapıyoruz?</p>
         <h2>Üreticimize Sunduğumuz Hizmetler</h2>
-        <div className="services-divider">♡</div>
+        <div className="services-divider" aria-hidden="true">♡</div>
       </div>
 
       <div className="services-list-container">
         {hizmetler.map((hizmet, index) => (
-          <div key={hizmet.id} className="service-row-item">
-            {/* Numara kısmı görseldeki o asil havayı destekleyecek */}
-            <div className="service-number">0{index + 1}</div>
+          <article key={hizmet.id} className="service-row-item">
+            <div className="service-number" aria-hidden="true">0{index + 1}</div>
             <div className="service-info-text">
               <h3>{hizmet.isim}</h3>
               <p>{hizmet.detay}</p>
             </div>
-          </div>
+          </article>
         ))}
       </div>
     </section>

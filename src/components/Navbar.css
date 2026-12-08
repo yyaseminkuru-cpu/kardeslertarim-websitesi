@@ -16,6 +16,8 @@
 
 .nav-logo {
   text-align: center;
+  color: inherit;
+  text-decoration: none;
 }
 
 .brand-name {

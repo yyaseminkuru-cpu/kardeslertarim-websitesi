@@ -8,8 +8,16 @@ function About() {
         {/* Sol Taraf: Amblem alanı */}
         <div className="about-visual-area">
           <div className="visual-square-box">
-            {/* Logo artık public klasöründen doğrudan ve hatasız geliyor */}
-            <img src="/2.png" alt="Kardeşler Tarım Kurumsal" className="about-logo-inside" />
+            {/* Dosya adı ve alt metni anlamlı: görsel aramada da bulunur.
+                width/height sayfa yüklenirken kaymayı (CLS) önler. */}
+            <img
+              src="/kardesler-tarim-logo.png"
+              alt="Kardeşler Tarım logosu - Mehmet Kuru, Erdemli / Mersin"
+              className="about-logo-inside"
+              width="500"
+              height="500"
+              loading="lazy"
+            />
           </div>
         
         </div>
@@ -22,7 +30,7 @@ function About() {
   <p className="about-paragraph">
     <strong>Mehmet KURU</strong>, 2001 yılında Çukurova Üniversitesi Ziraat Fakültesi'nden 
     başarıyla mezun olmasının ardından, edindiği akademik birikimi sahaya taşımak amacıyla 
-    2002 yılında <strong>Kardeşler Tarım</strong> işletmesini kurdu.
+    2002 yılında Mersin'in Erdemli ilçesinde <strong>Kardeşler Tarım</strong> işletmesini kurdu.
   </p>
   
   <p className="about-paragraph">

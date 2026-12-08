@@ -2,14 +2,119 @@
 <html lang="tr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no" />
-    
-    <title>Kardeşler Tarım</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ============ TEMEL SEO ============ -->
+    <!-- Başlık: Google sonuçlarında mavi link olarak görünür. ~50-60 karakter, en önemli kelimeler başta. -->
+    <title>Kardeşler Tarım | Erdemli Zirai İlaç, Gübre, Tohum ve Fide</title>
+    <!-- Açıklama: Başlığın altındaki gri metin. ~140-160 karakter, tıklamaya ikna eden bir cümle. -->
+    <meta
+      name="description"
+      content="Erdemli / Mersin'de 2002'den beri tohum, gübre, zirai ilaç ve fide satışı; toprak analizi, reçeteli ilaçlama ve bahçe kurulumu danışmanlığı."
+    />
+    <!-- Kanonik adres: "Bu sayfanın asıl adresi budur" demek. Özel alan adı alınırsa burası güncellenmeli. -->
+    <link rel="canonical" href="https://kardesler-tarim.vercel.app/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Kardeşler Tarım" />
+
+    <!-- ============ İKONLAR ============ -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#3A5F43" />
+
+    <!-- ============ SOSYAL MEDYA ÖNİZLEMESİ (Open Graph) ============ -->
+    <!-- Link WhatsApp, Facebook, Instagram, LinkedIn'de paylaşılınca çıkan kart. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content="Kardeşler Tarım" />
+    <meta property="og:url" content="https://kardesler-tarim.vercel.app/" />
+    <meta property="og:title" content="Kardeşler Tarım | Erdemli Zirai İlaç, Gübre, Tohum ve Fide" />
+    <meta
+      property="og:description"
+      content="2002'den beri Erdemli / Mersin'de üreticinin yanında: tohum, gübre, zirai ilaç, fide ve tarım danışmanlığı."
+    />
+    <meta property="og:image" content="https://kardesler-tarim.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kardeşler Tarım logosu — Tohum, Gübre, Zirai İlaç, Fide — Erdemli / Mersin" />
+    <!-- X (Twitter) kartı -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kardeşler Tarım | Erdemli Zirai İlaç, Gübre, Tohum ve Fide" />
+    <meta
+      name="twitter:description"
+      content="2002'den beri Erdemli / Mersin'de üreticinin yanında: tohum, gübre, zirai ilaç, fide ve tarım danışmanlığı."
+    />
+    <meta name="twitter:image" content="https://kardesler-tarim.vercel.app/og-image.png" />
+
+    <!-- ============ YAPILANDIRILMIŞ VERİ (Schema.org JSON-LD) ============ -->
+    <!-- Google'a işletmeyi makinenin anlayacağı dilde anlatır: ad, adres, telefon, ürünler... -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Store",
+            "@id": "https://kardesler-tarim.vercel.app/#isletme",
+            "name": "Kardeşler Tarım",
+            "description": "Erdemli / Mersin'de tohum, gübre, zirai ilaç ve fide satışı; toprak analizi, reçeteli ilaçlama desteği ve bahçe kurulumu danışmanlığı.",
+            "url": "https://kardesler-tarim.vercel.app/",
+            "logo": "https://kardesler-tarim.vercel.app/kardesler-tarim-logo.png",
+            "image": "https://kardesler-tarim.vercel.app/og-image.png",
+            "telephone": "+90-535-644-30-58",
+            "email": "mehmetkuru-1980@hotmail.com",
+            "foundingDate": "2002",
+            "founder": { "@type": "Person", "name": "Mehmet Kuru" },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Tabureli Mahallesi, Bozalan Sokak, No: 30/1A",
+              "addressLocality": "Erdemli",
+              "addressRegion": "Mersin",
+              "addressCountry": "TR"
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Erdemli" },
+              { "@type": "AdministrativeArea", "name": "Mersin" }
+            ],
+            "knowsAbout": ["Zirai ilaç", "Gübre", "Tohum", "Fide", "Meyve fidanı", "Toprak analizi", "Damla sulama"],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+90-535-644-30-58",
+              "contactType": "customer service",
+              "availableLanguage": "Turkish"
+            },
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Ürün ve Hizmetler",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Sertifikalı tohum" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Organik ve kimyasal gübre" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Zirai ilaç" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Sebze fidesi ve meyve fidanı" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Toprak analizi ve danışmanlık" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reçeteli ilaçlama desteği" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Anahtar teslim bahçe kurulumu" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gübreleme programı" } }
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://kardesler-tarim.vercel.app/#website",
+            "url": "https://kardesler-tarim.vercel.app/",
+            "name": "Kardeşler Tarım",
+            "inLanguage": "tr-TR",
+            "publisher": { "@id": "https://kardesler-tarim.vercel.app/#isletme" }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Derleme sırasında (npm run build) sayfanın tüm HTML'i buraya yazılır (prerender).
+         Böylece arama motorları JavaScript çalıştırmadan içeriği görür. -->
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
